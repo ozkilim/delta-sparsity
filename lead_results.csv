@@ -1,0 +1,97 @@
+layer,model,energy_left,K50_pca,K50_omp,K80_pca,K80_omp,K90_pca,K90_omp
+0,position table only,0.6726241707801819,,,,,,
+0,1 token: linear map of lookup,0.0009356449008919299,,,,,,
+0,1 token: + per-token mean,0.0009230657597072423,,,,,,
+0,2 tokens (additive tables),0.0009295723866671324,,,,,,
+0,4 tokens (additive tables),0.0009435119573026896,,,,,,
+0,4 tokens + scalar x running mean of misses,0.0009275370393879712,,,,,,
+0,"dynamic only: ridge(running mean, prev state) [dense]",0.6160062551498413,,,,,,
+0,"all: ridge(4 tokens, running mean, prev) [dense]",1.4314563259176794e-06,,,,,,
+1,position table only,0.8417250514030457,,,,,,
+1,1 token: linear map of lookup,0.0748874619603157,,,,,,
+1,1 token: + per-token mean,0.06888080388307571,,,,,,
+1,2 tokens (additive tables),0.06062900647521019,,,,,,
+1,4 tokens (additive tables),0.05743863806128502,,,,,,
+1,4 tokens + scalar x running mean of misses,0.05421159416437149,,,,,,
+1,"dynamic only: ridge(running mean, prev state) [dense]",0.7451345324516296,,,,,,
+1,"all: ridge(4 tokens, running mean, prev) [dense]",0.055047303438186646,,,,,,
+2,position table only,0.8830122351646423,21.0,1.0,97.0,1.0,173.0,2.0
+2,1 token: linear map of lookup,0.11027535051107407,,,,,,
+2,1 token: + per-token mean,0.10356739908456802,0.0,0.0,0.0,0.0,0.0,0.0
+2,2 tokens (additive tables),0.08984342962503433,0.0,0.0,0.0,0.0,0.0,0.0
+2,4 tokens (additive tables),0.08383407443761826,0.0,0.0,0.0,0.0,0.0,0.0
+2,4 tokens + scalar x running mean of misses,0.07781348377466202,0.0,0.0,0.0,0.0,0.0,0.0
+2,"dynamic only: ridge(running mean, prev state) [dense]",0.7626108527183533,,,,,,
+2,"all: ridge(4 tokens, running mean, prev) [dense]",0.07373698800802231,0.0,0.0,0.0,0.0,0.0,0.0
+3,position table only,0.9168615341186523,,,,,,
+3,1 token: linear map of lookup,0.2076905220746994,,,,,,
+3,1 token: + per-token mean,0.198757603764534,,,,,,
+3,2 tokens (additive tables),0.1607195883989334,,,,,,
+3,4 tokens (additive tables),0.1469549983739853,,,,,,
+3,4 tokens + scalar x running mean of misses,0.13858334720134735,,,,,,
+3,"dynamic only: ridge(running mean, prev state) [dense]",0.7506560683250427,,,,,,
+3,"all: ridge(4 tokens, running mean, prev) [dense]",0.12655042111873627,,,,,,
+4,position table only,0.941456139087677,,,,,,
+4,1 token: linear map of lookup,0.3142947554588318,,,,,,
+4,1 token: + per-token mean,0.3032967448234558,,,,,,
+4,2 tokens (additive tables),0.2468828409910202,,,,,,
+4,4 tokens (additive tables),0.22891663014888763,,,,,,
+4,4 tokens + scalar x running mean of misses,0.2201930582523346,,,,,,
+4,"dynamic only: ridge(running mean, prev state) [dense]",0.7365899682044983,,,,,,
+4,"all: ridge(4 tokens, running mean, prev) [dense]",0.194383904337883,,,,,,
+5,position table only,0.9560853242874146,36.0,1.0,144.0,4.0,240.0,19.0
+5,1 token: linear map of lookup,0.3937655985355377,,,,,,
+5,1 token: + per-token mean,0.38156646490097046,0.0,0.0,37.0,4.0,123.0,21.0
+5,2 tokens (additive tables),0.31343650817871094,0.0,0.0,23.0,3.0,106.0,22.0
+5,4 tokens (additive tables),0.29085609316825867,0.0,0.0,18.0,3.0,100.0,24.0
+5,4 tokens + scalar x running mean of misses,0.28084468841552734,0.0,0.0,15.0,3.0,96.0,23.0
+5,"dynamic only: ridge(running mean, prev state) [dense]",0.7087730765342712,,,,,,
+5,"all: ridge(4 tokens, running mean, prev) [dense]",0.2326326221227646,0.0,0.0,3.0,1.0,73.0,19.0
+6,position table only,0.9662689566612244,,,,,,
+6,1 token: linear map of lookup,0.45908838510513306,,,,,,
+6,1 token: + per-token mean,0.4462173581123352,,,,,,
+6,2 tokens (additive tables),0.38046297430992126,,,,,,
+6,4 tokens (additive tables),0.35988500714302063,,,,,,
+6,4 tokens + scalar x running mean of misses,0.3476504385471344,,,,,,
+6,"dynamic only: ridge(running mean, prev state) [dense]",0.7015054225921631,,,,,,
+6,"all: ridge(4 tokens, running mean, prev) [dense]",0.2819250524044037,,,,,,
+7,position table only,0.9740673899650574,,,,,,
+7,1 token: linear map of lookup,0.5105083584785461,,,,,,
+7,1 token: + per-token mean,0.4971425235271454,,,,,,
+7,2 tokens (additive tables),0.43844032287597656,,,,,,
+7,4 tokens (additive tables),0.41776272654533386,,,,,,
+7,4 tokens + scalar x running mean of misses,0.39904460310935974,,,,,,
+7,"dynamic only: ridge(running mean, prev state) [dense]",0.6880540251731873,,,,,,
+7,"all: ridge(4 tokens, running mean, prev) [dense]",0.3137434124946594,,,,,,
+8,position table only,0.9804919958114624,43.0,2.0,163.0,9.0,263.0,36.0
+8,1 token: linear map of lookup,0.5621479749679565,,,,,,
+8,1 token: + per-token mean,0.548041582107544,2.0,1.0,86.0,10.0,185.0,40.0
+8,2 tokens (additive tables),0.49656763672828674,0.0,1.0,77.0,11.0,177.0,43.0
+8,4 tokens (additive tables),0.4776979982852936,0.0,0.0,74.0,12.0,174.0,45.0
+8,4 tokens + scalar x running mean of misses,0.4530627131462097,0.0,0.0,69.0,12.0,168.0,45.0
+8,"dynamic only: ridge(running mean, prev state) [dense]",0.68320232629776,,,,,,
+8,"all: ridge(4 tokens, running mean, prev) [dense]",0.3547075092792511,0.0,0.0,40.0,7.0,138.0,39.0
+9,position table only,0.9856221675872803,,,,,,
+9,1 token: linear map of lookup,0.6167945265769958,,,,,,
+9,1 token: + per-token mean,0.6024359464645386,,,,,,
+9,2 tokens (additive tables),0.5563452243804932,,,,,,
+9,4 tokens (additive tables),0.5391658544540405,,,,,,
+9,4 tokens + scalar x running mean of misses,0.5036541819572449,,,,,,
+9,"dynamic only: ridge(running mean, prev state) [dense]",0.6765483617782593,,,,,,
+9,"all: ridge(4 tokens, running mean, prev) [dense]",0.3948928117752075,,,,,,
+10,position table only,0.9897599816322327,,,,,,
+10,1 token: linear map of lookup,0.6752011775970459,,,,,,
+10,1 token: + per-token mean,0.6612452268600464,,,,,,
+10,2 tokens (additive tables),0.6213911771774292,,,,,,
+10,4 tokens (additive tables),0.602332353591919,,,,,,
+10,4 tokens + scalar x running mean of misses,0.5500943660736084,,,,,,
+10,"dynamic only: ridge(running mean, prev state) [dense]",0.6748051047325134,,,,,,
+10,"all: ridge(4 tokens, running mean, prev) [dense]",0.4434000849723816,,,,,,
+11,position table only,0.9908125996589661,39.0,2.0,161.0,16.0,262.0,50.0
+11,1 token: linear map of lookup,0.7191159129142761,,,,,,
+11,1 token: + per-token mean,0.7057785391807556,13.0,2.0,117.0,18.0,218.0,54.0
+11,2 tokens (additive tables),0.6695771217346191,11.0,2.0,113.0,20.0,214.0,56.0
+11,4 tokens (additive tables),0.6508855223655701,10.0,1.0,112.0,20.0,213.0,56.0
+11,4 tokens + scalar x running mean of misses,0.5832465887069702,4.0,1.0,97.0,19.0,199.0,55.0
+11,"dynamic only: ridge(running mean, prev state) [dense]",0.6860581636428833,,,,,,
+11,"all: ridge(4 tokens, running mean, prev) [dense]",0.4886550307273865,0.0,0.0,77.0,15.0,179.0,50.0
