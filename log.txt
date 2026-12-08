@@ -1,0 +1,233 @@
+versions: sae_lens 6.54.14 transformer_lens 2.18.0 torch 2.15.0
+data: Skylion007/openwebtext (streaming, shuffle seed 0, buffer 10k) tokens (300, 128) acts (13, 300, 128, 768)
+[L0] sanity: SAE EV 0.9777  random/state energy ratio 1.996
+[L0] OMP done 76s
+[L0] done in 96s
+[L1] sanity: SAE EV 0.9495  random/state energy ratio 1.996
+[L1] OMP done 60s
+[L1] done in 75s
+[L2] sanity: SAE EV 0.9420  random/state energy ratio 1.995
+[L2] OMP done 57s
+[L2] done in 71s
+[L3] sanity: SAE EV 0.9190  random/state energy ratio 1.996
+[L3] OMP done 58s
+[L3] done in 78s
+[L4] sanity: SAE EV 0.9000  random/state energy ratio 1.997
+[L4] OMP done 64s
+[L4] done in 79s
+[L5] sanity: SAE EV 0.8864  random/state energy ratio 1.997
+[L5] OMP done 70s
+[L5] done in 84s
+[L6] sanity: SAE EV 0.8736  random/state energy ratio 1.998
+[L6] OMP done 71s
+[L6] done in 115s
+[L7] sanity: SAE EV 0.8632  random/state energy ratio 1.998
+[L7] OMP done 74s
+[L7] done in 90s
+[L8] sanity: SAE EV 0.8549  random/state energy ratio 1.998
+[L8] OMP done 76s
+[L8] done in 90s
+[L9] sanity: SAE EV 0.8440  random/state energy ratio 1.998
+[L9] OMP done 77s
+[L9] done in 102s
+[L10] sanity: SAE EV 0.8114  random/state energy ratio 1.999
+[L10] OMP done 70s
+[L10] done in 85s
+[L11] sanity: SAE EV 0.8101  random/state energy ratio 1.999
+[L11] OMP done 75s
+[L11] done in 90s
+
+ layer                                        check    value
+     0             basis A explained(768)-1 max abs 0.000000
+     0             basis B explained(768)-1 max abs 0.000000
+     0       SAE recon explained variance of states 0.977739
+     0 mean||xa-xb||^2 / mean||x-mu||^2 (expect ~2) 1.996000
+     1             basis A explained(768)-1 max abs 0.000000
+     1             basis B explained(768)-1 max abs 0.000000
+     1       SAE recon explained variance of states 0.949461
+     1 mean||xa-xb||^2 / mean||x-mu||^2 (expect ~2) 1.996480
+     2             basis A explained(768)-1 max abs 0.000000
+     2             basis B explained(768)-1 max abs 0.000000
+     2       SAE recon explained variance of states 0.941963
+     2 mean||xa-xb||^2 / mean||x-mu||^2 (expect ~2) 1.995400
+     3             basis A explained(768)-1 max abs 0.000000
+     3             basis B explained(768)-1 max abs 0.000000
+     3       SAE recon explained variance of states 0.919047
+     3 mean||xa-xb||^2 / mean||x-mu||^2 (expect ~2) 1.996160
+     4             basis A explained(768)-1 max abs 0.000000
+     4             basis B explained(768)-1 max abs 0.000000
+     4       SAE recon explained variance of states 0.899965
+     4 mean||xa-xb||^2 / mean||x-mu||^2 (expect ~2) 1.996939
+     5             basis A explained(768)-1 max abs 0.000000
+     5             basis B explained(768)-1 max abs 0.000000
+     5       SAE recon explained variance of states 0.886448
+     5 mean||xa-xb||^2 / mean||x-mu||^2 (expect ~2) 1.997406
+     6             basis A explained(768)-1 max abs 0.000000
+     6             basis B explained(768)-1 max abs 0.000000
+     6       SAE recon explained variance of states 0.873573
+     6 mean||xa-xb||^2 / mean||x-mu||^2 (expect ~2) 1.998218
+     7             basis A explained(768)-1 max abs 0.000000
+     7             basis B explained(768)-1 max abs 0.000000
+     7       SAE recon explained variance of states 0.863194
+     7 mean||xa-xb||^2 / mean||x-mu||^2 (expect ~2) 1.998217
+     8             basis A explained(768)-1 max abs 0.000000
+     8             basis B explained(768)-1 max abs 0.000000
+     8       SAE recon explained variance of states 0.854934
+     8 mean||xa-xb||^2 / mean||x-mu||^2 (expect ~2) 1.997884
+     9             basis A explained(768)-1 max abs 0.000000
+     9             basis B explained(768)-1 max abs 0.000000
+     9       SAE recon explained variance of states 0.844035
+     9 mean||xa-xb||^2 / mean||x-mu||^2 (expect ~2) 1.998214
+    10             basis A explained(768)-1 max abs 0.000000
+    10             basis B explained(768)-1 max abs 0.000000
+    10       SAE recon explained variance of states 0.811373
+    10 mean||xa-xb||^2 / mean||x-mu||^2 (expect ~2) 1.998593
+    11             basis A explained(768)-1 max abs 0.000000
+    11             basis B explained(768)-1 max abs 0.000000
+    11       SAE recon explained variance of states 0.810099
+    11 mean||xa-xb||^2 / mean||x-mu||^2 (expect ~2) 1.998959
+
+                            0       1       2       3       4       5        6        7        8        9        10       11
+layer                    0.000   1.000   2.000   3.000   4.000   5.000    6.000    7.000    8.000    9.000   10.000   11.000
+cos_adjacent             0.352   0.247   0.226   0.246   0.271   0.300    0.321    0.347    0.362    0.374    0.379    0.374
+cos_random               0.006   0.006   0.005   0.004   0.003   0.002    0.001    0.001    0.001    0.001    0.001    0.001
+diff_over_state_norm     1.130   1.186   1.203   1.191   1.175   1.161    1.150    1.132    1.120    1.115    1.118    1.126
+L0_mean                 12.459  14.926  18.987  26.124  33.460  44.229   50.980   58.721   66.666   72.571   55.813   60.543
+L0_median                9.000  13.000  17.000  25.000  32.000  43.000   50.000   58.000   66.000   72.000   55.000   60.000
+jaccard_adjacent         0.258   0.166   0.174   0.155   0.139   0.139    0.135    0.146    0.140    0.131    0.117    0.100
+jaccard_random           0.046   0.023   0.017   0.012   0.009   0.006    0.006    0.005    0.005    0.005    0.003    0.003
+nnz_df_adjacent         15.000  24.000  31.000  44.000  58.000  77.000   90.000  102.000  117.000  128.000   99.000  109.000
+nnz_df_random           18.000  27.000  36.000  50.000  65.000  87.000  100.000  116.000  132.000  144.000  110.000  120.000
+sae_explained_variance   0.978   0.949   0.942   0.919   0.900   0.886    0.874    0.863    0.855    0.844    0.811    0.810
+
+median K@0.8
+basis             A_neuron  B_pca        C_sae        D_omp
+layer target                                               
+0     adjacent       256.0  256.0          2.0          2.0
+      cross_layer     64.0   16.0          NaN         32.0
+      lag16          256.0  256.0          2.0          NaN
+      lag2           256.0  256.0          2.0          NaN
+      lag4           256.0  256.0          2.0          NaN
+      lag8           256.0  256.0          2.0          NaN
+      random_pair    256.0  256.0          4.0          2.0
+      state          256.0  128.0          2.0          2.0
+1     adjacent       256.0  128.0          2.0          2.0
+      cross_layer    256.0  256.0          NaN  not reached
+      lag16          256.0  128.0          2.0          NaN
+      lag2           256.0  128.0          2.0          NaN
+      lag4           256.0  128.0          2.0          NaN
+      lag8           256.0  128.0          2.0          NaN
+      random_pair    256.0  256.0          4.0          2.0
+      state          256.0  128.0          2.0          1.0
+2     adjacent       256.0  128.0          2.0          2.0
+      cross_layer    256.0  256.0          NaN  not reached
+      lag16          256.0  128.0          4.0          NaN
+      lag2           256.0  128.0          2.0          NaN
+      lag4           256.0  128.0          4.0          NaN
+      lag8           256.0  128.0          4.0          NaN
+      random_pair    256.0  256.0          4.0          2.0
+      state          256.0  128.0          2.0          1.0
+3     adjacent       256.0  128.0          4.0          2.0
+      cross_layer    256.0  256.0          NaN  not reached
+      lag16          256.0  256.0          8.0          NaN
+      lag2           256.0  256.0          4.0          NaN
+      lag4           256.0  256.0          8.0          NaN
+      lag8           256.0  256.0          8.0          NaN
+      random_pair    256.0  256.0          8.0          4.0
+      state          256.0  128.0          4.0          2.0
+4     adjacent       256.0  256.0          8.0          4.0
+      cross_layer    256.0  256.0          NaN  not reached
+      lag16          256.0  256.0         16.0          NaN
+      lag2           256.0  256.0          8.0          NaN
+      lag4           256.0  256.0          8.0          NaN
+      lag8           256.0  256.0          8.0          NaN
+      random_pair    256.0  256.0         16.0          8.0
+      state          256.0  256.0          8.0          4.0
+5     adjacent       256.0  256.0         16.0          8.0
+      cross_layer    256.0  256.0          NaN  not reached
+      lag16          256.0  256.0         16.0          NaN
+      lag2           256.0  256.0         16.0          NaN
+      lag4           256.0  256.0         16.0          NaN
+      lag8           256.0  256.0         16.0          NaN
+      random_pair    256.0  256.0         16.0          8.0
+      state          256.0  256.0         16.0          4.0
+6     adjacent       256.0  256.0         16.0          8.0
+      cross_layer    256.0  256.0          NaN  not reached
+      lag16          256.0  256.0         32.0          NaN
+      lag2           256.0  256.0         16.0          NaN
+      lag4           256.0  256.0         16.0          NaN
+      lag8           256.0  256.0         32.0          NaN
+      random_pair    256.0  256.0         32.0          8.0
+      state          256.0  256.0         16.0          8.0
+7     adjacent       256.0  256.0         32.0          8.0
+      cross_layer    256.0  256.0          NaN  not reached
+      lag16          256.0  256.0         32.0          NaN
+      lag2           256.0  256.0         32.0          NaN
+      lag4           256.0  256.0         32.0          NaN
+      lag8           256.0  256.0         32.0          NaN
+      random_pair    256.0  256.0         32.0         16.0
+      state          256.0  256.0         16.0          8.0
+8     adjacent       256.0  256.0         32.0         16.0
+      cross_layer    256.0  256.0          NaN  not reached
+      lag16          256.0  256.0         64.0          NaN
+      lag2           256.0  256.0         32.0          NaN
+      lag4           256.0  256.0         32.0          NaN
+      lag8           256.0  256.0         32.0          NaN
+      random_pair    256.0  256.0         64.0         16.0
+      state          256.0  256.0         32.0         16.0
+9     adjacent       256.0  256.0         64.0         16.0
+      cross_layer    256.0  256.0          NaN         64.0
+      lag16          256.0  256.0         64.0          NaN
+      lag2           256.0  256.0         64.0          NaN
+      lag4           256.0  256.0         64.0          NaN
+      lag8           256.0  256.0         64.0          NaN
+      random_pair    256.0  256.0         64.0         16.0
+      state          256.0  256.0         32.0         16.0
+10    adjacent       256.0  256.0  not reached         32.0
+      cross_layer     64.0   32.0          NaN         32.0
+      lag16          256.0  256.0        128.0          NaN
+      lag2           256.0  256.0        128.0          NaN
+      lag4           256.0  256.0        128.0          NaN
+      lag8           256.0  256.0        128.0          NaN
+      random_pair    256.0  256.0        128.0         32.0
+      state          256.0  256.0         64.0         16.0
+11    adjacent       256.0  256.0  not reached         32.0
+      cross_layer      8.0    1.0          NaN          1.0
+      lag16          256.0  256.0  not reached          NaN
+      lag2           256.0  256.0  not reached          NaN
+      lag4           256.0  256.0  not reached          NaN
+      lag8           256.0  256.0  not reached          NaN
+      random_pair    256.0  256.0        128.0         32.0
+      state          256.0  256.0         64.0         16.0
+
+basis C ceiling (median explained with all nonzero features)
+target  adjacent  lag16   lag2   lag4   lag8  random_pair  state
+layer                                                           
+0          0.998  0.998  0.998  0.998  0.998          NaN  0.998
+1          0.969  0.963  0.968  0.966  0.964        0.963  0.966
+2          0.961  0.954  0.959  0.957  0.955        0.954  0.958
+3          0.933  0.926  0.931  0.928  0.926        0.927  0.931
+4          0.909  0.904  0.907  0.906  0.904        0.906  0.909
+5          0.890  0.888  0.891  0.890  0.889        0.890  0.892
+6          0.872  0.874  0.875  0.875  0.875        0.876  0.878
+7          0.860  0.864  0.863  0.864  0.864        0.866  0.865
+8          0.846  0.854  0.851  0.853  0.854        0.856  0.856
+9          0.830  0.840  0.837  0.839  0.840        0.844  0.845
+10         0.798  0.806  0.803  0.805  0.805        0.811  0.811
+11         0.789  0.798  0.794  0.796  0.797        0.806  0.805
+
+decision rule inputs (inf = 0.8 not reached)
+ layer  C_adj  B_adj  C_rand  C_state  D_adj  cond1_C_le_B_third  cond2_C_25pct_below_rand  cond3_C_le_state  dead_C_ge_B  dead_adj_eq_rand
+     0    2.0  256.0     4.0      2.0    2.0                True                      True              True        False             False
+     1    2.0  128.0     4.0      2.0    2.0                True                      True              True        False             False
+     2    2.0  128.0     4.0      2.0    2.0                True                      True              True        False             False
+     3    4.0  128.0     8.0      4.0    2.0                True                      True              True        False             False
+     4    8.0  256.0    16.0      8.0    4.0                True                      True              True        False             False
+     5   16.0  256.0    16.0     16.0    8.0                True                     False              True        False              True
+     6   16.0  256.0    32.0     16.0    8.0                True                      True              True        False             False
+     7   32.0  256.0    32.0     16.0    8.0                True                     False             False        False              True
+     8   32.0  256.0    64.0     32.0   16.0                True                      True              True        False             False
+     9   64.0  256.0    64.0     32.0   16.0                True                     False             False        False              True
+    10    inf  256.0   128.0     64.0   32.0               False                     False             False         True             False
+    11    inf  256.0   128.0     64.0   32.0               False                     False             False         True             False
+done

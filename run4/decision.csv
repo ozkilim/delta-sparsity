@@ -1,0 +1,5 @@
+layer,C_adj,B_adj,C_rand,C_state,D_adj,cond1_C_le_B_third,cond2_C_25pct_below_rand,cond3_C_le_state,dead_C_ge_B,dead_adj_eq_rand
+2,2.0,128.0,4.0,2.0,2.0,True,True,True,False,False
+5,16.0,256.0,16.0,16.0,8.0,True,False,True,False,True
+8,32.0,256.0,64.0,32.0,16.0,True,True,True,False,False
+11,inf,256.0,128.0,64.0,32.0,False,False,False,True,False

@@ -1,0 +1,17 @@
+layer,check,value
+2,basis A explained(768)-1 max abs,0.0
+2,basis B explained(768)-1 max abs,0.0
+2,SAE recon explained variance of states,0.9419625401496887
+2,mean||xa-xb||^2 / mean||x-mu||^2 (expect ~2),1.9954004287719727
+5,basis A explained(768)-1 max abs,0.0
+5,basis B explained(768)-1 max abs,0.0
+5,SAE recon explained variance of states,0.8864479064941406
+5,mean||xa-xb||^2 / mean||x-mu||^2 (expect ~2),1.9974056482315063
+8,basis A explained(768)-1 max abs,0.0
+8,basis B explained(768)-1 max abs,0.0
+8,SAE recon explained variance of states,0.8549336194992065
+8,mean||xa-xb||^2 / mean||x-mu||^2 (expect ~2),1.997883915901184
+11,basis A explained(768)-1 max abs,0.0
+11,basis B explained(768)-1 max abs,0.0
+11,SAE recon explained variance of states,0.8100985288619995
+11,mean||xa-xb||^2 / mean||x-mu||^2 (expect ~2),1.998958945274353

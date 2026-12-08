@@ -1,0 +1,9 @@
+sae-lens==6.54.14
+transformer-lens==2.18.0
+torch==2.15.0
+numpy==1.26.4
+pyarrow==19.0.1
+datasets==5.0.1
+transformers==4.57.6
+pandas==3.0.6
+matplotlib==3.11.2

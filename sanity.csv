@@ -1,0 +1,49 @@
+layer,check,value
+0,basis A explained(768)-1 max abs,0.0
+0,basis B explained(768)-1 max abs,0.0
+0,SAE recon explained variance of states,0.977739155292511
+0,mean||xa-xb||^2 / mean||x-mu||^2 (expect ~2),1.995999813079834
+1,basis A explained(768)-1 max abs,0.0
+1,basis B explained(768)-1 max abs,0.0
+1,SAE recon explained variance of states,0.949460506439209
+1,mean||xa-xb||^2 / mean||x-mu||^2 (expect ~2),1.9964795112609863
+2,basis A explained(768)-1 max abs,0.0
+2,basis B explained(768)-1 max abs,0.0
+2,SAE recon explained variance of states,0.9419625401496887
+2,mean||xa-xb||^2 / mean||x-mu||^2 (expect ~2),1.9954004287719727
+3,basis A explained(768)-1 max abs,0.0
+3,basis B explained(768)-1 max abs,0.0
+3,SAE recon explained variance of states,0.9190468192100525
+3,mean||xa-xb||^2 / mean||x-mu||^2 (expect ~2),1.9961597919464111
+4,basis A explained(768)-1 max abs,0.0
+4,basis B explained(768)-1 max abs,0.0
+4,SAE recon explained variance of states,0.8999651670455933
+4,mean||xa-xb||^2 / mean||x-mu||^2 (expect ~2),1.9969391822814941
+5,basis A explained(768)-1 max abs,0.0
+5,basis B explained(768)-1 max abs,0.0
+5,SAE recon explained variance of states,0.8864479064941406
+5,mean||xa-xb||^2 / mean||x-mu||^2 (expect ~2),1.9974056482315063
+6,basis A explained(768)-1 max abs,0.0
+6,basis B explained(768)-1 max abs,0.0
+6,SAE recon explained variance of states,0.8735734224319458
+6,mean||xa-xb||^2 / mean||x-mu||^2 (expect ~2),1.9982177019119263
+7,basis A explained(768)-1 max abs,0.0
+7,basis B explained(768)-1 max abs,0.0
+7,SAE recon explained variance of states,0.8631935715675354
+7,mean||xa-xb||^2 / mean||x-mu||^2 (expect ~2),1.9982168674468994
+8,basis A explained(768)-1 max abs,0.0
+8,basis B explained(768)-1 max abs,0.0
+8,SAE recon explained variance of states,0.8549336194992065
+8,mean||xa-xb||^2 / mean||x-mu||^2 (expect ~2),1.997883915901184
+9,basis A explained(768)-1 max abs,0.0
+9,basis B explained(768)-1 max abs,0.0
+9,SAE recon explained variance of states,0.8440346717834473
+9,mean||xa-xb||^2 / mean||x-mu||^2 (expect ~2),1.998213529586792
+10,basis A explained(768)-1 max abs,0.0
+10,basis B explained(768)-1 max abs,0.0
+10,SAE recon explained variance of states,0.8113725781440735
+10,mean||xa-xb||^2 / mean||x-mu||^2 (expect ~2),1.9985928535461426
+11,basis A explained(768)-1 max abs,0.0
+11,basis B explained(768)-1 max abs,0.0
+11,SAE recon explained variance of states,0.8100985288619995
+11,mean||xa-xb||^2 / mean||x-mu||^2 (expect ~2),1.998958945274353
