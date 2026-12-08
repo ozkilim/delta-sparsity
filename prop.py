@@ -172,12 +172,14 @@ import matplotlib.pyplot as plt
 fig, axes = plt.subplots(1, 2, figsize=(12, 4.6))
 d = res[res.edit == "random"]
 for _, r in d.iterrows():
+    if "sanity" in r.config or "first 8 positions" in r.config and "SAE" in r.config:
+        continue                                   # sanity is ~0; windowed SAE overlaps the unwindowed lines
     single = "only:" in r.config
     axes[0].plot(LAYERS, [r[f"missing_arrive_L{L}"] for L in LAYERS], marker="o", ms=3,
                  ls=":" if single else "-", label=r.config)
-axes[0].set_yscale("log"); axes[0].set_xticks(LAYERS); axes[0].set_xlabel("layer")
+axes[0].set_yscale("log"); axes[0].set_ylim(0.02, 1e11); axes[0].set_xlim(1.8, 11.2); axes[0].set_xticks(LAYERS); axes[0].set_xlabel("layer")
 axes[0].set_ylabel("share of the true change missing from the arriving state")
-axes[0].set_title("Error carried through the layers (random edit)"); axes[0].legend(fontsize=5.5)
+axes[0].set_title("Error carried through the layers (random edit)"); axes[0].legend(fontsize=6.5, loc='upper left')
 dd = d[~d.config.str.contains("only:")]
 axes[1].barh(range(len(dd)), dd.kl, color="#1f77b4")
 axes[1].set_yticks(range(len(dd))); axes[1].set_yticklabels(dd.config, fontsize=7); axes[1].invert_yaxis()
